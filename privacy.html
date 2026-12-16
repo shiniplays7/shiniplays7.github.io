@@ -40,6 +40,25 @@ including the Limited Use requirements. The app uses YouTube API Services; by us
 <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of data is described in the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
+<h2>YouTube API Services</h2>
+<p>The app uses YouTube API Services. It calls the YouTube Data API only to (1) upload the owner's videos to the owner's
+channel with their title, description, tags and scheduled publish time, and (2) read the owner's own channel ID and name to
+confirm the upload goes to the right channel. It does not read, store or analyse any other YouTube data, and it does not
+show YouTube content to anyone.</p>
+<p>By using the app you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Data retention and deletion</h2>
+<ul>
+  <li>The only data the app keeps is the OAuth access/refresh token (stored in a local file on the owner's computer) and the
+      channel ID and name used for the channel check. No YouTube API data is stored beyond that.</li>
+  <li>A local log keeps the video ID of each upload for scheduling, for at most 30 days, and is then deleted.</li>
+  <li>To delete all stored data: revoke the app's access at
+      <a href="https://myaccount.google.com/permissions">Google account permissions</a> (Third-party apps &amp; services),
+      and delete the app's token file. When access is revoked, the token stops working immediately.</li>
+  <li>Requests to delete data can also be sent to shiniplays7@gmail.com and are handled within 7 days.</li>
+</ul>
+
 <h2>Revoking access</h2>
 <p>Access can be revoked at any time from
 <a href="https://myaccount.google.com/permissions">Google account permissions</a> and from each platform's
