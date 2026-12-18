@@ -13,7 +13,7 @@
 <body>
 <p><a href="index.html">&larr; SHINIPLAYS7 Uploader</a></p>
 <h1>Privacy Policy</h1>
-<p><em>Last updated: December 16, 2026</em></p>
+<p><em>Last updated: December 18, 2026</em></p>
 
 <p>SHINIPLAYS7 Uploader ("the app") is a private tool operated by the owner of the SHINIPLAYS7 channel
 ("we"). It is used only by the channel owner, on the channel owner's own accounts.</p>
@@ -23,8 +23,13 @@
   <li><strong>YouTube (Google):</strong> through the YouTube Data API, the app uploads videos to the owner's channel and
       sets their title, description, tags and publish time. It reads basic channel information (channel ID and name)
       only to confirm it is uploading to the correct channel.</li>
-  <li><strong>Instagram, TikTok and X:</strong> the app publishes videos with captions to the owner's own accounts
-      through each platform's official API.</li>
+  <li><strong>Instagram (Meta):</strong> through the Instagram API, the app publishes the owner's short videos as Reels with
+      captions to the owner's own professional account. It reads the account's ID, username and follower/post counts only to
+      confirm it is publishing to the correct account, and the number of posts made in the last 24 hours to stay within the
+      platform's limits.</li>
+  <li><strong>TikTok:</strong> through TikTok's Login Kit and Content Posting API, the app sends the owner's videos to the
+      owner's own TikTok inbox as drafts; the owner reviews and publishes them in the TikTok app. It reads the account's
+      basic profile (open ID and display name) only to confirm it is the correct account.</li>
 </ul>
 <p>The app does not access, collect or store data about viewers or any other users.</p>
 
@@ -50,12 +55,16 @@ Google's handling of data is described in the <a href="https://policies.google.c
 
 <h2>Data retention and deletion</h2>
 <ul>
-  <li>The only data the app keeps is the OAuth access/refresh token (stored in a local file on the owner's computer) and the
-      channel ID and name used for the channel check. No YouTube API data is stored beyond that.</li>
-  <li>A local log keeps the video ID of each upload for scheduling, for at most 30 days, and is then deleted.</li>
+  <li>The only data the app keeps is each platform's access token (stored in local files on the owner's computer) and the
+      owner's own account/channel ID and name used for the account check. No YouTube, Instagram or TikTok API data is stored
+      beyond that.</li>
+  <li>A local log keeps the post/video ID and time of each upload for scheduling, for at most 30 days, and is then deleted
+      automatically. After that only the file name of the owner's own short is kept, marked as used, so the same short is
+      never posted twice; it contains no platform or user data.</li>
   <li>To delete all stored data: revoke the app's access at
       <a href="https://myaccount.google.com/permissions">Google account permissions</a> (Third-party apps &amp; services),
-      and delete the app's token file. When access is revoked, the token stops working immediately.</li>
+      in Instagram (Settings &gt; Apps and websites) and in TikTok (Settings &gt; Security &gt; Apps and services), and delete
+      the app's token files. When access is revoked, the tokens stop working immediately.</li>
   <li>Requests to delete data can also be sent to shiniplays7@gmail.com and are handled within 7 days.</li>
 </ul>
 
@@ -72,7 +81,7 @@ connected-apps settings. Deleting the token files on the owner's computer also r
 <h2>سياسة الخصوصية</h2>
 <p>هذه الأداة خاصة بصاحب قناة SHINIPLAYS7 فقط، وتستخدم حساباته هو فقط لنشر مقاطعه. لا تجمع أي بيانات عن المشاهدين
 أو أي مستخدم آخر، ولا تشارك أي بيانات مع أي جهة. مفاتيح الدخول محفوظة على جهاز صاحب القناة فقط، ويقدر يلغيها في أي وقت
-من إعدادات حسابه في قوقل وكل منصة.</p>
+من إعدادات حسابه في قوقل وكل منصة. سجلات الرفع تنحذف تلقائياً بعد ٣٠ يوم، ويبقى فقط اسم المقطع عشان ما يتكرر نشره.</p>
 <p>للتواصل: shiniplays7@gmail.com</p>
 </div>
 </body>
